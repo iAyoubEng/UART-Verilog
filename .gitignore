@@ -1,0 +1,36 @@
+# Vivado generated files and directories
+*.jou
+*.log
+*.str
+*.backup.*
+*.pb
+*.wdb
+*.vcd
+
+# Vivado project internals
+*/.Xil/
+*/Rx.cache/
+*/Rx.hw/
+*/Rx.ip_user_files/
+*/Rx.runs/
+*/Rx.sim/
+*/project_1.cache/
+*/project_1.hw/
+*/project_1.ip_user_files/
+*/project_1.runs/
+*/project_1.sim/
+
+# Compiled simulation objects
+*.sdb
+*.obj
+*.exe
+*.wdb
+xsim.dir/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Editor files
+*.swp
+*~
